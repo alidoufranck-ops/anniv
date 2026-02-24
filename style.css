@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  /*background: linear-gradient(135deg, #ff9a9e, #fad0c4);*/
+  background-image: url(WhatsApp\ Image\ 2026-02-24\ at\ 03.24.19.jpeg);
+  color: #fff;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  animation: pop 1.5s infinite alternate;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #fff;
+  color: #ff5f7e;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Message */
+.message {
+  background: rgba(255,255,255,0.15);
+  padding: 30px 20px;
+}
+
+.message h2 {
+  margin-bottom: 15px;
+}
+
+/* Galerie photos */
+.gallery {
+  padding: 30px 15px;
+}
+
+.photos {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.photos img {
+  width: 140px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Vidéos */
+.videos {
+  padding: 30px 10px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+video {
+  width: 100%;
+  border-radius: 15px;
+  height: 300px;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Animation */
+@keyframes pop {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+/* Responsive tablette */
+@media (min-width: 768px) {
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.intro {
+  height: 100vh;
+  background: radial-gradient(circle, #000, #1a001f);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.intro h1 {
+  font-size: 2.2rem;
+  color: #ff7ad9;
+}
+.quiz {
+  padding: 40px 20px;
+  background: rgba(0,0,0,0.3);
+  margin-top: 30px;
+}
+
+.quiz h2 {
+  margin-bottom: 10px;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.choices button {
+  padding: 15px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: white;
+  color: #ff5fa2;
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 1.1rem;
+  animation: fade 1s ease-in-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
